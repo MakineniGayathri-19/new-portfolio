@@ -1,99 +1,553 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Gayathri Portfolio</title>
-<link rel ="stylesheet" href ="style.css">
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Makineni Lakshmi Basava Gayathri | Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Makineni Lakshmi Basava Gayathri — B.Tech CSE Undergraduate at SRM University–AP, Research Intern, and Web & Systems Developer."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
 </head>
-
 <body>
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#hero" class="brand">Gayathri<span>.</span></a>
 
-<div class="container">
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-<header>
-<h1>Makineni Lakshmi Basava Gayathri</h1>
-<p>CSE Undergraduate | Web Development Enthusiast</p>
-<p>gayathri_makineni@srmap.edu.in | 8712214555 | Tenali, Andhra Pradesh</p>
-</header>
+      <div class="nav-actions">
+        <button
+          id="theme-toggle"
+          class="icon-btn"
+          type="button"
+          aria-label="Toggle dark mode"
+          title="Toggle theme"
+        >
+          <span id="theme-icon">🌙</span>
+        </button>
+        <button
+          id="menu-toggle"
+          class="icon-btn menu-btn"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
 
-<div class="section">
-<h2>Profile</h2>
-<p>
-Motivated and enthusiastic Computer Science undergraduate with a strong foundation
-in programming and web development. Skilled in C++, HTML/CSS, and JavaScript.
-Passionate about creating clean user interfaces and continuously improving technical skills.
-</p>
-</div>
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="container hero-content">
+        <p class="status-pill">B.Tech CSE @ SRM University–AP · Open to Hackathons &amp; SWE Roles</p>
+        <h1>Makineni Lakshmi Basava Gayathri</h1>
+        <p class="hero-subtitle">
+          Computer Science undergraduate building web applications, algorithmic C/C++ systems,
+          and machine learning research-backed tools.
+        </p>
 
-<div class="section">
-<h2>Education</h2>
-<p><strong>SRM University AP</strong><br>B.Tech CSE (2024–2028) — CGPA: 8.3</p>
-<p><strong>NRI College, Tenali</strong><br>Intermediate MPC (2022–2024) — 946/1000</p>
-<p><strong>DR KKR Gowtham School</strong><br>SSC (2021–2022) — 563/600</p>
-</div>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a
+            href="https://github.com/MakineniGayathri-19"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary"
+          >
+            GitHub
+          </a>
+          <a
+            href="https://www.linkedin.com/in/lakshmi-basava-gayathri-makineni-47b779344/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary"
+          >
+            LinkedIn
+          </a>
+          <a href="#contact" class="btn btn-ghost">Contact Me</a>
+        </div>
 
-<div class="section skills">
-<h2>Skills</h2>
-<ul>
-<li>C++</li>
-<li>C (Intermediate)</li>
-<li>JavaScript (Intermediate)</li>
-<li>Java (Basics)</li>
-<li>HTML & CSS</li>
-<li>GitHub</li>
-<li>Visual Studio Code</li>
-</ul>
-</div>
+        <div class="hero-highlights">
+          <div class="highlight-item">
+            <span class="highlight-value">8.3 CGPA</span>
+            <span class="highlight-label">B.Tech CSE (2024–2028)</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-value">Research Intern</span>
+            <span class="highlight-label">SRM University–AP (Summer 2026)</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-value">SWEEYAM '26</span>
+            <span class="highlight-label">Hackathon Participant</span>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<div class="section">
-<h2>Favorite Movie & Hero</h2>
-<div class="favorites">
-<a href="https://www.thehansindia.com/cinema/biography/nandamuri-balakrishna-biography-telugu-film-icon-and-politician-778092" target="_blank">
-Balakrishna
-</a>
-<a href="https://www.imdb.com/title/tt15295220/" target="_blank">
-BRO
-</a>
-</div>
-</div>
+    <!-- About & Education -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">About</p>
+          <h2>Background &amp; Education</h2>
+        </div>
 
-<div class="section">
-<h2>Daily Routine</h2>
-<div class="table-container">
-<table>
-<tr>
-<th>Time</th>
-<th>Activity</th>
-</tr>
-<tr><td>5:00 AM</td><td>Wake up</td></tr>
-<tr><td>5:00 – 6:00 AM</td><td>Exercise</td></tr>
-<tr><td>6:00 – 7:30 AM</td><td>Get ready for college</td></tr>
-<tr><td>7:30 – 9:00 AM</td><td>Bus travel</td></tr>
-<tr><td>9:00 AM – 5:30 PM</td><td>College classes</td></tr>
-<tr><td>5:30 – 7:30 PM</td><td>Return home</td></tr>
-<tr><td>7:30 – 8:30 PM</td><td>Study</td></tr>
-<tr><td>8:30 PM</td><td>Dinner</td></tr>
-<tr><td>10:00 PM</td><td>Sleep</td></tr>
-</table>
-</div>
-</div>
+        <div class="about-grid">
+          <div class="card about-summary">
+            <h3>Who I Am</h3>
+            <p>
+              I am a Computer Science undergraduate at <strong>SRM University–AP</strong> with strong
+              foundations in Data Structures, Algorithms, Object-Oriented Programming, DBMS,
+              Operating Systems, and Web Development.
+            </p>
+            <p>
+              I work with <strong>C++, C, Java, Python, JavaScript, HTML, and CSS</strong>, and have
+              beginner-level experience in Machine Learning through academic research and hands-on
+              projects. I enjoy collaborating in hackathons and turning practical problems into
+              clean, usable software.
+            </p>
+          </div>
 
-<div class="section hobbies">
-<h2>Hobbies</h2>
-<ul>
-<li>Reading interesting books</li>
-<li>Thriving into new technologies</li>
-<li>Swimming</li>
-<li>Running and physical activities</li>
-</ul>
-</div>
+          <div class="education-list">
+            <article class="card edu-card">
+              <div class="edu-top">
+                <h3>SRM University–AP</h3>
+                <span class="date-badge">2024 – 2028</span>
+              </div>
+              <p class="edu-degree">B.Tech in Computer Science and Engineering</p>
+              <p class="edu-meta">Andhra Pradesh, India · <strong>CGPA: 8.3</strong></p>
+              <p class="edu-coursework">
+                Coursework: Data Structures, Algorithms, OOP, DBMS
+              </p>
+            </article>
 
-<div class="footer">
-<p>© 2026 Gayathri | Portfolio Website</p>
-</div>
+            <article class="card edu-card">
+              <div class="edu-top">
+                <h3>NRI College, Tenali</h3>
+                <span class="date-badge">2022 – 2024</span>
+              </div>
+              <p class="edu-degree">Intermediate (MPC)</p>
+              <p class="edu-meta">Andhra Pradesh, India · <strong>Score: 946 / 1000</strong></p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
 
-</div>
+    <!-- Experience / Internship -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Experience</p>
+          <h2>Internship</h2>
+        </div>
 
+        <article class="card experience-card">
+          <div class="exp-header">
+            <div>
+              <h3>Research Intern – Summer Research Program</h3>
+              <p class="exp-org">SRM University–AP · Andhra Pradesh, India</p>
+            </div>
+            <span class="date-badge">June 2026 – July 2026</span>
+          </div>
+          <ul class="exp-bullets">
+            <li>
+              Reviewed <strong>10 recent IEEE papers</strong> on machine learning applications in
+              biometric identity, health prediction, and fraud analytics.
+            </li>
+            <li>
+              Analyzed <strong>SVM, Random Forest, CNN, BiLSTM, and XGBoost</strong>, along with
+              feature engineering techniques and benchmark datasets, and prepared a comparative
+              research report.
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header projects-header">
+          <div>
+            <p class="section-eyebrow">Work</p>
+            <h2>Featured Projects</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="web">Web</button>
+            <button class="filter-btn" type="button" data-filter="python">Python &amp; Data</button>
+            <button class="filter-btn" type="button" data-filter="systems">C / C++</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <article class="card project-card" data-category="web">
+            <div class="project-top">
+              <span class="project-type">Web Application</span>
+              <a
+                href="https://github.com/MakineniGayathri-19/pawfectcare-website-build"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="repo-link"
+              >
+                GitHub ↗
+              </a>
+            </div>
+            <h3>PawfectCare – Pet Grooming Website</h3>
+            <p>
+              Pet grooming appointment platform for body wash, spa, haircut, and nail care services,
+              featuring date/time slot selection and a shop-owner approval workflow.
+            </p>
+            <div class="tag-list">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="python web">
+            <div class="project-top">
+              <span class="project-type">Full-Stack / Intelligence</span>
+              <a
+                href="https://github.com/MakineniGayathri-19/LogisticsUpdate-AI-Logistics-Disruption-Monitoring-Operational-Intelligence-Platform"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="repo-link"
+              >
+                GitHub ↗
+              </a>
+            </div>
+            <h3>LogisticsUpdate AI</h3>
+            <p>
+              Collaborative logistics disruption monitoring platform that ingests public alerts,
+              scores 24-hour weather exposure, matches historical precedents via TF-IDF, and
+              generates structured operational reports.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">Scikit-learn</span>
+              <span class="tag">HTML/CSS/JS</span>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="web">
+            <div class="project-top">
+              <span class="project-type">Security / Web App</span>
+              <a
+                href="https://github.com/MakineniGayathri-19/file-sentinal-restore-"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="repo-link"
+              >
+                GitHub ↗
+              </a>
+            </div>
+            <h3>Sentinel – File Integrity &amp; Recovery</h3>
+            <p>
+              File integrity monitoring and recovery application for fingerprinting important files,
+              detecting unauthorized changes, tracking event logs, and restoring verified backups.
+            </p>
+            <div class="tag-list">
+              <span class="tag">TypeScript</span>
+              <span class="tag">Monitoring</span>
+              <span class="tag">Backups</span>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="python">
+            <div class="project-top">
+              <span class="project-type">Python &amp; Statistics</span>
+              <a
+                href="https://github.com/MakineniGayathri-19/weather-predictor-app"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="repo-link"
+              >
+                GitHub ↗
+              </a>
+            </div>
+            <h3>Weather Predictor &amp; Trend CLI</h3>
+            <p>
+              Python CLI fetching live weather via Open-Meteo, predicting next-day temperatures with
+              OLS linear regression, visualizing terminal trends, and running automated unit tests.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Linear Regression</span>
+              <span class="tag">Open-Meteo API</span>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="web">
+            <div class="project-top">
+              <span class="project-type">Frontend JS</span>
+              <a
+                href="https://github.com/MakineniGayathri-19/To-Do-list-"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="repo-link"
+              >
+                GitHub ↗
+              </a>
+            </div>
+            <h3>To-Do Web Application</h3>
+            <p>
+              Interactive task manager built with HTML, CSS, and JavaScript featuring dynamic DOM
+              manipulation and clean event handling.
+            </p>
+            <div class="tag-list">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="systems">
+            <div class="project-top">
+              <span class="project-type">C++ / OOP</span>
+              <a
+                href="https://github.com/MakineniGayathri-19/SHOPPING-MANAGEMENT-SYSTEM"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="repo-link"
+              >
+                GitHub ↗
+              </a>
+            </div>
+            <h3>Shopping Management System</h3>
+            <p>
+              Console-based shopping management application in C++ implementing Object-Oriented
+              Programming principles, persistent file handling, and menu-driven workflows.
+            </p>
+            <div class="tag-list">
+              <span class="tag">C++</span>
+              <span class="tag">OOP</span>
+              <span class="tag">File Handling</span>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="systems">
+            <div class="project-top">
+              <span class="project-type">Algorithms / C++</span>
+              <a
+                href="https://github.com/MakineniGayathri-19/cc-project"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="repo-link"
+              >
+                GitHub ↗
+              </a>
+            </div>
+            <h3>Smart Route Optimization System</h3>
+            <p>
+              C++ route optimization project focused on computing efficient paths using core data
+              structures and algorithmic problem-solving.
+            </p>
+            <div class="tag-list">
+              <span class="tag">C++</span>
+              <span class="tag">Algorithms</span>
+              <span class="tag">DSA</span>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="systems">
+            <div class="project-top">
+              <span class="project-type">Systems / C</span>
+              <a
+                href="https://github.com/MakineniGayathri-19/SRMS-Project"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="repo-link"
+              >
+                GitHub ↗
+              </a>
+            </div>
+            <h3>Student Record Management System</h3>
+            <p>
+              Structured record-keeping system built in C for managing, searching, and updating
+              student records cleanly.
+            </p>
+            <div class="tag-list">
+              <span class="tag">C</span>
+              <span class="tag">Structured Programming</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Capabilities</p>
+          <h2>Technical Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="card skill-group">
+            <h3>Languages</h3>
+            <div class="tag-list">
+              <span class="tag">C++</span>
+              <span class="tag">C</span>
+              <span class="tag">Java</span>
+              <span class="tag">Python</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+
+          <div class="card skill-group">
+            <h3>Web Development</h3>
+            <div class="tag-list">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">DOM Manipulation</span>
+              <span class="tag">Responsive Design</span>
+            </div>
+          </div>
+
+          <div class="card skill-group">
+            <h3>Core CS &amp; ML</h3>
+            <div class="tag-list">
+              <span class="tag">Data Structures</span>
+              <span class="tag">Algorithms</span>
+              <span class="tag">OOP</span>
+              <span class="tag">DBMS &amp; SQL</span>
+              <span class="tag">Operating Systems</span>
+              <span class="tag">Machine Learning (Beginner)</span>
+              <span class="tag">Research Literature Analysis</span>
+            </div>
+          </div>
+
+          <div class="card skill-group">
+            <h3>Tools &amp; Soft Skills</h3>
+            <div class="tag-list">
+              <span class="tag">GitHub</span>
+              <span class="tag">Visual Studio Code</span>
+              <span class="tag">macOS</span>
+              <span class="tag">Problem Solving</span>
+              <span class="tag">Teamwork</span>
+              <span class="tag">Communication</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section id="achievements" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Milestones</p>
+          <h2>Achievements &amp; Certifications</h2>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="card achievement-card">
+            <span class="achievement-badge">Hackathon</span>
+            <h3>SWEEYAM Hackathon 2026</h3>
+            <p>
+              Participated in a collaborative hackathon focused on problem-solving, rapid ideation,
+              and building innovative solutions under time constraints.
+            </p>
+          </article>
+
+          <article class="card achievement-card">
+            <span class="achievement-badge">Certification</span>
+            <h3>SQL Basics Certification</h3>
+            <p>
+              Demonstrated foundational proficiency in SQL queries, relational database concepts,
+              and database management.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="card contact-box">
+          <div class="contact-info">
+            <p class="section-eyebrow">Get in Touch</p>
+            <h2>Let's Connect</h2>
+            <p>
+              Always excited to collaborate on hackathons, software engineering projects, and
+              research initiatives.
+            </p>
+          </div>
+
+          <div class="contact-links">
+            <div class="contact-row">
+              <span class="contact-label">Email</span>
+              <a href="mailto:gayathri_makineni@srmap.edu.in" id="email-text">
+                gayathri_makineni@srmap.edu.in
+              </a>
+              <button id="copy-email-btn" class="copy-btn" type="button">Copy</button>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label">Phone</span>
+              <a href="tel:+918712214555">+91 8712214555</a>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label">LinkedIn</span>
+              <a
+                href="https://www.linkedin.com/in/lakshmi-basava-gayathri-makineni-47b779344/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                linkedin.com/in/lakshmi-basava-gayathri-makineni
+              </a>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label">GitHub</span>
+              <a
+                href="https://github.com/MakineniGayathri-19"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                github.com/MakineniGayathri-19
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Makineni Lakshmi Basava Gayathri</p>
+      <a href="#hero" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
